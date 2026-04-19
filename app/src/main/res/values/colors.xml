@@ -1,0 +1,9 @@
+<resources>
+    <color name="yellow_primary">#FFD93D</color>
+    <color name="coral_red">#FF6B6B</color>
+    <color name="sky_blue">#4ECDC4</color>
+    <color name="leaf_green">#95E06C</color>
+    <color name="soft_purple">#A06CD5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
